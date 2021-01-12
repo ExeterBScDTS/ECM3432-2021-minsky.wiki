@@ -16,5 +16,9 @@
 
 <https://github.com/ECM3432-R>
 
+## Project Kanban
+
+<https://github.com/ExeterBScDTS/ECM3432-2021-minsky/projects>
+
 <https://github.com/ECM3432-V>
 
